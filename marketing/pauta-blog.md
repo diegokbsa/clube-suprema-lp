@@ -9,6 +9,7 @@ maiores clubes, entrar no Clube Suprema, sair do clube, ID do clube H2 e Liga, c
 Fichas 24h por PIX, depósito não caiu, Suprema Poker é confiável, formatos de torneio, Spin Suprema, perguntas do suporte.
 
 ## Regras e fundamentos
+- [x] 2026-12-01 carta-queimada-no-texas-holdem | Carta queimada: o que sai antes do flop, do turn e do river, e o RP-5 quando a mesa abre cedo | carta queimada poker
 - [x] 2026-10-30 ranking-de-maos-do-poker | Ranking das mãos do poker, da carta alta ao royal flush, com exemplos | ranking das mãos do poker
 - [x] 2026-10-31 regras-do-texas-holdem | Regras do Texas Hold'em passo a passo: blinds, rodadas de aposta e showdown | regras do texas holdem
 - [x] 2026-10-31 acoes-do-poker-check-call-raise-fold | Check, bet, call, raise e fold: o que cada ação faz e quando usar | o que é check no poker
