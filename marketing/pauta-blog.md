@@ -47,7 +47,7 @@ Fichas 24h por PIX, depósito não caiu, Suprema Poker é confiável, formatos d
 - [ ] bolha-do-torneio | Bolha do torneio: como jogar perto da zona de prêmios | bolha poker torneio
 - [x] 2026-12-02 o-que-e-icm-no-poker | ICM: por que as fichas valem diferente no fim do torneio | o que é icm poker
 - [ ] torneio-bounty-pko | Torneio bounty e PKO: como funciona a recompensa por eliminação | torneio bounty como funciona
-- [ ] rebuy-reentry-addon | Rebuy, re-entry e add-on: diferenças e quando vale a pena | o que é add on no poker
+- [x] 2026-12-03 rebuy-reentry-e-add-on | Rebuy, re-entry e add-on: o que a folha abre, sem dizer se vale comprar | o que é add on no poker
 - [ ] satelite-de-poker | Satélite: como funciona o torneio que dá vaga em outro torneio | satélite poker
 - [ ] mesa-final-de-torneio | Mesa final: como mudar o jogo com poucos jogadores | mesa final poker dicas
 - [ ] sit-and-go-como-jogar | Sit & Go: como jogar do começo ao heads-up | como jogar sit and go
