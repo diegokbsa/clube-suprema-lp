@@ -44,7 +44,7 @@ Fichas 24h por PIX, depósito não caiu, Suprema Poker é confiável, formatos d
 - [x] 2026-11-23 stack-em-big-blinds | Stack em big blinds e stack efetivo: como medir as fichas | stack efetivo poker
 ## Torneios
 - [x] 2026-12-05 push-or-fold-stack-curto | Push or fold: como jogar com stack curto no torneio | push or fold poker
-- [ ] bolha-do-torneio | Bolha do torneio: como jogar perto da zona de prêmios | bolha poker torneio
+- [x] 2026-12-05 bolha-do-torneio | Bolha do torneio: a uma eliminação da premiação | bolha poker torneio
 - [x] 2026-12-02 o-que-e-icm-no-poker | ICM: por que as fichas valem diferente no fim do torneio | o que é icm poker
 - [ ] torneio-bounty-pko | Torneio bounty e PKO: como funciona a recompensa por eliminação | torneio bounty como funciona
 - [x] 2026-12-03 rebuy-reentry-e-add-on | Rebuy, re-entry e add-on: o que a folha abre, sem dizer se vale comprar | o que é add on no poker
